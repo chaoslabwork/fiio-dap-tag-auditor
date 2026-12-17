@@ -12,6 +12,7 @@ from pathlib import Path
 from PIL import Image
 
 import audit_dap_library as auditor
+import fiio_dap_checker as checker
 
 
 class AuditorTests(unittest.TestCase):
@@ -39,6 +40,14 @@ class AuditorTests(unittest.TestCase):
             self.assertEqual(summary["total_playable"], 0)
             self.assertEqual(summary["needs_repair_tracks"], 0)
             self.assertEqual(auditor.main([tmp]), 0)
+
+    def test_checker_html_report_contains_cta(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            summary = auditor.audit_directory(Path(tmp))
+            html_out = checker.build_html_report(summary)
+            self.assertIn(auditor.BOOTH_URL, html_out)
+            self.assertIn(auditor.GUMROAD_URL, html_out)
+            self.assertIn("fiio_dap_tool.exe", html_out)
 
 
 if __name__ == "__main__":

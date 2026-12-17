@@ -41,6 +41,7 @@ TARGET_EXTS = {".m4a", ".mp3", ".flac"}
 DRM_EXTS = {".m4p"}
 INTERFERING_FREEFORM_TOKENS = ("genre", "style", "mood", "grouping")
 
+BOOTH_URL = "https://chaoslabwork.booth.pm/items/9421832"
 GUMROAD_URL = "https://chaoslab3.gumroad.com/l/wawqzzf"
 ZENN_URL = "https://zenn.dev/chaoslabwork/articles/fiio-r7-android-dap-tag-artwork-adb-sync"
 DEVTO_URL = "https://dev.to/chaoslabwork/fixing-unknown-genres-missing-artwork-on-fiio-daps-android-snowsky-echo-4-parser-traps-4mp0"
@@ -482,7 +483,8 @@ def print_summary(summary: Dict[str, Any]) -> None:
     if repair > 0:
         print(f"Found {repair} tracks with DAP compatibility issues (no files modified).")
         print("Want 1-click JSON-backed repair + SOF0 optimization + native playlists?")
-        print(f"  -> Windows GUI (.exe) + Full Python Tool Pack: {GUMROAD_URL}")
+        print(f"  -> Windows GUI (.exe) + Full Python Tool Pack (Global $9): {GUMROAD_URL}")
+        print(f"  -> Windows GUI (.exe) + Full Python Tool Pack (Japan BOOTH ¥980): {BOOTH_URL}")
         print(f"  -> Technical deep-dive (EN): {DEVTO_URL}")
         print(f"  -> Technical deep-dive (JA): {ZENN_URL}")
     else:

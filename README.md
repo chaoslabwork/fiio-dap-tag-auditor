@@ -21,7 +21,17 @@ This repository provides a **100% read-only Python scanner** (`audit_dap_library
 
 ---
 
-## Quick Start (100% Read-Only)
+## Windows Standalone Checker (No Python Required)
+
+Don't want to install Python or use the terminal? Download **`fiio_dap_checker.exe`** from [GitHub Releases (Latest)](https://github.com/chaoslabwork/fiio-dap-tag-auditor/releases/latest) and double-click it (100% read-only GUI scanner, zero file modification).
+
+1. Download `fiio_dap_checker.exe` from the [Releases page](https://github.com/chaoslabwork/fiio-dap-tag-auditor/releases/latest) and double-click it.
+2. On first launch, Windows SmartScreen may show **"Windows protected your PC"** (because this is an unsigned indie binary; full source code is open in this repo). Click **"More info" -> "Run anyway"**.
+3. Drag & drop your music folder (or click **Browse...**) and click **Start Read-Only Scan** to view a detailed HTML report in your browser.
+
+---
+
+## Quick Start (Python CLI — 100% Read-Only)
 
 ```bash
 git clone https://github.com/chaoslabwork/fiio-dap-tag-auditor.git
@@ -50,7 +60,7 @@ If the auditor finds hundreds of incompatible tracks in your library and you wan
 ![FiiO DAP & Snowsky Echo Tool Pack GUI](images/fiio_dap_gui_preview_en.png)
 
 * **[Download Complete Tool Pack on Gumroad ($9 — Standalone Windows GUI `.exe` + Full Python Source)](https://chaoslab3.gumroad.com/l/wawqzzf)**
-  * **No Python required on Windows:** Drag & drop your music folder onto `fiio_dap_tool.exe` (`Check -> Backup & Repair -> Export Playlists -> ADB Sync` in one window)
+  * **No Python required on Windows:** Drag & drop your music folder onto `fiio_dap_tool.exe` (`Check -> Backup & Repair` in Tab 1 with no ADB needed for microSD copying, plus Playlist Converter in Tab 2)
   * **Automatic JSON Backup + Integrity Verification** before touching any file
   * **Japanese / Unicode Metadata Protection (`JP_CHAR_RE`)** to prevent English genre overwrites
   * **Dual Playlist Export:** FiiO Music (`.playlist.m3u8` BOM+LF) **and** Snowsky Echo (`.m3u` no-BOM+CRLF)

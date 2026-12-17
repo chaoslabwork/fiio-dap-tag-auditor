@@ -17,7 +17,17 @@ PC（iTunes / MusicBee / foobar2000 / Mp3tag）では完璧に表示されるの
 
 ---
 
-## 使い方（読み取り専用）
+## Python 不要で使う（Windows 単体チェックアプリ `fiio_dap_checker.exe`）
+
+Python のインストールやコマンド操作なしで診断したい方は、[GitHub Releases（最新版）](https://github.com/chaoslabwork/fiio-dap-tag-auditor/releases/latest) から **`fiio_dap_checker.exe`** をダウンロードしてダブルクリックするだけで使えます（100% 読み取り専用・修復機能なし）。
+
+1. [Releases ページ](https://github.com/chaoslabwork/fiio-dap-tag-auditor/releases/latest) から `fiio_dap_checker.exe` をダウンロードしてダブルクリックします。
+2. 初回のみ **「Windows によって PC が保護されました」（SmartScreen）** と表示された場合は、画面内の **「詳細情報」→「実行」** をクリックしてください（個人開発の未署名アプリのため表示されますが、全ソースコードはこのリポジトリに公開されています）。
+3. 音楽フォルダをドラッグ＆ドロップ（または「参照...」）して「診断を開始する」を押すと、ブラウザで詳細な診断レポートが開きます。
+
+---
+
+## 使い方（読み取り専用 CLI / Python 環境がある場合）
 
 ```bash
 git clone https://github.com/chaoslabwork/fiio-dap-tag-auditor.git

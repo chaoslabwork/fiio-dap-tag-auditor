@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 *.csv
 *.json
+build/
+dist/
+*.spec
+*.exe
+*.zip
