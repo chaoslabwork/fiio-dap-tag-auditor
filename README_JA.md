@@ -40,5 +40,6 @@ python audit_dap_library.py "D:\Music" --json audit_summary.json --csv audit_rep
 ![FiiO DAP & Snowsky Echo ツールパック GUI 画面](images/fiio_dap_gui_preview_ja.png)
 
 * **[note 有料版（国内向け・GUI .exe + 全ソース + 実機FAQ Q1〜Q9）](https://note.com/deep_crab3362/n/n52bab66f3194)**
+* **[BOOTH ダウンロード版（国内向け ¥980・GUI .exe + 全ソース ZIP 単体）](https://chaoslabwork.booth.pm/items/9421832)**（※note 有料版を購入された方は記事内から同じ ZIP をダウンロードできるため、二重購入にご注意ください）
 * **[Gumroad（英語圏向け $9・GUI .exe + 全ソース）](https://chaoslab3.gumroad.com/l/wawqzzf)**
 * **[Zenn 無料技術解説記事](https://zenn.dev/chaoslabwork/articles/fiio-r7-android-dap-tag-artwork-adb-sync)**
