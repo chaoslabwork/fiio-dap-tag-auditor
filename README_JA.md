@@ -53,3 +53,13 @@ python audit_dap_library.py "D:\Music" --json audit_summary.json --csv audit_rep
 * **[BOOTH ダウンロード版（国内向け ¥980・GUI .exe + 全ソース ZIP 単体）](https://chaoslabwork.booth.pm/items/9421832)**（※note 有料版を購入された方は記事内から同じ ZIP をダウンロードできるため、二重購入にご注意ください）
 * **[Gumroad（英語圏向け $9・GUI .exe + 全ソース）](https://chaoslab3.gumroad.com/l/wawqzzf)**
 * **[Zenn 無料技術解説記事](https://zenn.dev/chaoslabwork/articles/fiio-r7-android-dap-tag-artwork-adb-sync)**
+
+
+---
+
+## 個別の自動化ツール作成・Windows `.exe` 化のご相談
+
+本ツールの個別カスタマイズや、「手元の Python スクリプトを非破壊（Dry-Run・バックアップ付き）の Windows GUI `.exe` にしたい」といったスポット相談も受け付けています。
+
+- **対応範囲:** ローカル完結の Python 修正・安全化 / Dry-Run 付きファイル・CSV 一括処理 / 単体 GUI `.exe` 化（買い切り・ダミーデータ開発前提・目安 ¥15,000〜）
+- **[自動化ツール作成・スクリプト修正のご相談フォーム](https://forms.gle/yQUyNP86AiFNvx8HA)**（返信目安：24〜48時間以内）

@@ -71,3 +71,13 @@ If the auditor finds hundreds of incompatible tracks in your library and you wan
 ## Related Technical Write-Ups
 * [Dev.to (EN): Fixing 'Unknown' Genres & Missing Artwork on FiiO DAPs (Android & Snowsky Echo): 4 Parser Traps from Auditing 2,669 Tracks](https://dev.to/chaoslabwork/fixing-unknown-genres-missing-artwork-on-fiio-daps-android-snowsky-echo-4-parser-traps-4mp0)
 * [Zenn (JA): FiiO DAP（Android機＆Snowsky Echo）のジャンルUnknown・ジャケ写非表示を根絶！4大罠と自動同期](https://zenn.dev/chaoslabwork/articles/fiio-r7-android-dap-tag-artwork-adb-sync)
+
+
+---
+
+## Custom Local Automation & Windows `.exe` Packaging
+
+Need a custom variation of this tool, or want to turn your own Python script into a safe, non-destructive Windows GUI `.exe` (with Dry-Run mode, automatic backups, and SHA-256 verification)?
+
+- **Scope:** Local-only Python fixes, Dry-Run batch file/CSV tools, and PyInstaller GUI `.exe` packaging (one-time fixed fee, developed with anonymized dummy data only).
+- **[Submit a Custom Tool Request (Google Form)](https://forms.gle/yQUyNP86AiFNvx8HA)** *(typical reply within 24–48 hours)*
