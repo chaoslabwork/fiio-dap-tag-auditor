@@ -1,6 +1,9 @@
-# FiiO DAP & Snowsky Echo タグ・アートワーク互換性チェッカー（無料・読み取り専用 CLI）
+# FiiO DAP & Snowsky Echo タグ・アートワーク互換性チェッカー（無料・読み取り専用 CLI & Windows `.exe`）
 
 [English README is here](README.md)
+
+> **[Python不要 Windows `.exe` をダウンロード（Release v1.1.0）](https://github.com/chaoslabwork/fiio-dap-tag-auditor/releases/latest)**  
+> *100% 読み取り専用の GUI チェッカー（`fiio_dap_checker.exe`）です。初回起動時に SmartScreen が出た場合は「詳細情報」→「実行」で起動できます（[使い方・SmartScreen対処](#python-不要で使うwindows-単体チェックアプリ-fiio_dap_checkerexe) / リリースページに SHA-256 記載）。*
 
 PC（iTunes / MusicBee / foobar2000 / Mp3tag）では完璧に表示されるのに、**FiiO 製 Android DAP（FiiO Music）や Snowsky Echo（Echo Mini）へ移した瞬間に「ジャンルが Unknown になる」「ジャケ写が出ない」** 原因を、手元の音楽フォルダで安全にチェックできる **100% 読み取り専用** の診断スクリプトです。
 

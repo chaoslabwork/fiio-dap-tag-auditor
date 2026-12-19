@@ -1,6 +1,9 @@
-# FiiO DAP & Snowsky Echo Tag & Artwork Compatibility Auditor (Free Read-Only CLI)
+# FiiO DAP & Snowsky Echo Tag & Artwork Compatibility Auditor (Free Read-Only CLI & Windows `.exe`)
 
 [日本語版 README はこちら (README_JA.md)](README_JA.md)
+
+> **[Download Windows `.exe` (No Python Required) — Release v1.1.0](https://github.com/chaoslabwork/fiio-dap-tag-auditor/releases/latest)**  
+> *100% read-only GUI scanner (`fiio_dap_checker.exe`). If Windows SmartScreen appears, click **"More info" -> "Run anyway"**. See [Windows Standalone Checker](#windows-standalone-checker-no-python-required) and SHA-256 details on the release page.*
 
 **Why does your music library look spotless in iTunes, MusicBee, foobar2000, or Mp3tag—yet show `Unknown` genres or blank album covers on your FiiO Android DAP (FiiO Music) or Snowsky Echo?**
 
